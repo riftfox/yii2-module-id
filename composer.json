@@ -1,0 +1,19 @@
+{
+  "name": "riftfox/yii2-module-id",
+  "description": "A interface to provider a getModuleId() method,  you can implements it by yourself.",
+  "minimum-stability": "stable",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Riftfox",
+      "email": "riftfox@riftfox.com"
+    }
+  ],
+  "require": {
+  },
+  "autoload": {
+    "psr-4": {
+      "yii\\moduleId\\": "src/"
+    }
+  }
+}
